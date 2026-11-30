@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T00:03:33+01:00",
+  "updatedAt": "2026-11-30T01:07:24+01:00",
   "commands": [
     {
       "group": "",
@@ -133,6 +133,104 @@
         "!fishStats"
       ],
       "mod": false
+    },
+    {
+      "group": "GIVEAWAY",
+      "name": "[GIVEAWAY] Add User",
+      "triggers": [
+        "!addToGiveaway"
+      ],
+      "mod": true
+    },
+    {
+      "group": "GIVEAWAY",
+      "name": "[GIVEAWAY] Cancel",
+      "triggers": [
+        "!cancelGiveaway",
+        "!cancleGiveaway",
+        "!giveawayCancel",
+        "!giveawayCancle"
+      ],
+      "mod": true
+    },
+    {
+      "group": "GIVEAWAY",
+      "name": "[GIVEAWAY] Clear",
+      "triggers": [
+        "!clearGiveaway",
+        "!giveawayClear"
+      ],
+      "mod": true
+    },
+    {
+      "group": "GIVEAWAY",
+      "name": "[GIVEAWAY] Create",
+      "triggers": [
+        "!createGiveaway",
+        "!startGiveaway",
+        "!giveawayCreate",
+        "!giveawayStart"
+      ],
+      "mod": true
+    },
+    {
+      "group": "GIVEAWAY",
+      "name": "[GIVEAWAY] End",
+      "triggers": [
+        "!endGiveaway",
+        "!giveawayEnd"
+      ],
+      "mod": true
+    },
+    {
+      "group": "GIVEAWAY",
+      "name": "[GIVEAWAY] Enter",
+      "triggers": [
+        "!enter",
+        "!join"
+      ],
+      "mod": false
+    },
+    {
+      "group": "GIVEAWAY",
+      "name": "[GIVEAWAY] Info",
+      "triggers": [
+        "!giveaway",
+        "!raffle",
+        "!giveawayInfo",
+        "!raffleInfo"
+      ],
+      "mod": false
+    },
+    {
+      "group": "GIVEAWAY",
+      "name": "[GIVEAWAY] Lock",
+      "triggers": [
+        "!lockGiveaway",
+        "!giveawayLock"
+      ],
+      "mod": true
+    },
+    {
+      "group": "GIVEAWAY",
+      "name": "[GIVEAWAY] Pick Winner",
+      "triggers": [
+        "!pickWinner",
+        "!giveawayPickWinner",
+        "!pickWinnerGiveaway",
+        "!giveawayPick",
+        "!pickGiveaway"
+      ],
+      "mod": true
+    },
+    {
+      "group": "GIVEAWAY",
+      "name": "[GIVEAWAY] Unlock",
+      "triggers": [
+        "!unlockGiveaway",
+        "!giveawayUnlock"
+      ],
+      "mod": true
     },
     {
       "group": "INFERNOMATE CASINO",
@@ -534,6 +632,60 @@
       "triggers": [
         "!lurkStats",
         "!myLurks"
+      ],
+      "mod": false
+    },
+    {
+      "group": "MODERATION TOOLS",
+      "name": "[MODERATION TOOLS] Add Custom Command",
+      "triggers": [
+        "!addCom",
+        "!addComm",
+        "!addCommand",
+        "!addCmd",
+        "!cmdAdd",
+        "!commandAdd"
+      ],
+      "mod": true
+    },
+    {
+      "group": "MODERATION TOOLS",
+      "name": "[MODERATION TOOLS] Delete Custom Command",
+      "triggers": [
+        "!delCom",
+        "!delComm",
+        "!delCommand",
+        "!delCmd",
+        "!cmdDel",
+        "!commandDel"
+      ],
+      "mod": true
+    },
+    {
+      "group": "MODERATION TOOLS",
+      "name": "[MODERATION TOOLS] Set Category",
+      "triggers": [
+        "!category",
+        "!game",
+        "!setCategory",
+        "!setGame"
+      ],
+      "mod": true
+    },
+    {
+      "group": "MODERATION TOOLS",
+      "name": "[MODERATION TOOLS] Set Title",
+      "triggers": [
+        "!setTitle",
+        "!title"
+      ],
+      "mod": true
+    },
+    {
+      "group": "MODERATION TOOLS",
+      "name": "[MODERATION TOOLS] Translate Chat Message",
+      "triggers": [
+        "!translate"
       ],
       "mod": false
     },
@@ -1549,14 +1701,6 @@
         "!video"
       ],
       "mod": false
-    },
-    {
-      "group": "[MO] Mod Only",
-      "name": "[Mod] DailySubCounterInput",
-      "triggers": [
-        "!daily"
-      ],
-      "mod": true
     },
     {
       "group": "[MO] Mod Only",

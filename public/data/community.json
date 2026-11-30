@@ -1,44 +1,44 @@
 {
-  "updatedAt": "2026-11-28T00:03:33+01:00",
+  "updatedAt": "2026-11-30T01:07:24+01:00",
   "watchtime": {
-    "seconds": 29070060,
-    "viewers": 1907,
+    "seconds": 29331060,
+    "viewers": 1933,
     "top": [
       {
         "login": "vollkrasses",
         "name": "vollkrasses",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/97039414-c087-49c3-8a7a-1e9fed9aaf8d-profile_image-300x300.png",
-        "value": 2844960
+        "value": 2866860
       },
       {
         "login": "lenamelody",
         "name": "LenaMelody",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/e4b9e311-271c-4fa7-a5c3-37af00b57089-profile_image-300x300.png",
-        "value": 2715600
+        "value": 2728860
       },
       {
         "login": "red_deevil",
         "name": "red_deevil",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/50054dfe-3f56-4df6-a27d-c7bff9c8bb7a-profile_image-300x300.png",
-        "value": 1486440
+        "value": 1503540
       },
       {
         "login": "pierreliusmaximus",
         "name": "PierreliusMaximus",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/ad3126fd-fa95-411c-9b38-3b866a63a9a4-profile_image-300x300.png",
-        "value": 1452000
-      },
-      {
-        "login": "headman_666",
-        "name": "headman_666",
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/41884fb4-1f06-4dc4-9c13-b90590178ddd-profile_image-300x300.jpeg",
-        "value": 1413720
+        "value": 1458600
       },
       {
         "login": "lynox97",
         "name": "Lynox97",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/6e97e9f6-e68f-4486-85ab-ebe6abfbcf35-profile_image-300x300.png",
-        "value": 1410960
+        "value": 1433580
+      },
+      {
+        "login": "headman_666",
+        "name": "headman_666",
+        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/41884fb4-1f06-4dc4-9c13-b90590178ddd-profile_image-300x300.jpeg",
+        "value": 1429320
       },
       {
         "login": "fabyshi",
@@ -50,13 +50,13 @@
         "login": "phoebe_coma",
         "name": "phoebe_coma",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/e70a0974-3bf0-43bf-a2f5-b2c97f2e8588-profile_image-300x300.png",
-        "value": 1197360
+        "value": 1210920
       },
       {
         "login": "schlenki",
         "name": "Schlenki",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/1c96c6da-3133-4bdb-9b11-5727ffbb81ff-profile_image-300x300.png",
-        "value": 921240
+        "value": 921660
       },
       {
         "login": "das_wildfraeulein",
@@ -192,32 +192,32 @@
     ]
   },
   "checkins": {
-    "count": 762,
+    "count": 767,
     "people": 24,
     "top": [
       {
         "login": "vollkrasses",
         "name": "vollkrasses",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/97039414-c087-49c3-8a7a-1e9fed9aaf8d-profile_image-300x300.png",
-        "value": 129
+        "value": 130
       },
       {
         "login": "lenamelody",
         "name": "LenaMelody",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/e4b9e311-271c-4fa7-a5c3-37af00b57089-profile_image-300x300.png",
-        "value": 121
+        "value": 122
       },
       {
         "login": "red_deevil",
         "name": "red_deevil",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/50054dfe-3f56-4df6-a27d-c7bff9c8bb7a-profile_image-300x300.png",
-        "value": 119
+        "value": 120
       },
       {
         "login": "schlenki",
         "name": "Schlenki",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/1c96c6da-3133-4bdb-9b11-5727ffbb81ff-profile_image-300x300.png",
-        "value": 115
+        "value": 116
       },
       {
         "login": "damagebutter",
@@ -229,7 +229,7 @@
         "login": "phoebe_coma",
         "name": "phoebe_coma",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/e70a0974-3bf0-43bf-a2f5-b2c97f2e8588-profile_image-300x300.png",
-        "value": 52
+        "value": 53
       },
       {
         "login": "fabyshi",

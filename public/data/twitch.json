@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-30T23:55:12+01:00",
+  "updatedAt": "2026-12-01T23:37:03+01:00",
   "subs": {
-    "total": 7,
-    "tier1": 7,
+    "total": 6,
+    "tier1": 6,
     "tier2": 0,
     "tier3": 0,
     "gifted": 0,
@@ -136,7 +136,7 @@
     ]
   },
   "bits": {
-    "topTotal": 7746,
+    "topTotal": 8246,
     "top": [
       {
         "login": "ihugooo",
@@ -145,16 +145,16 @@
         "value": 1600
       },
       {
+        "login": "das_wildfraeulein",
+        "name": "das_wildfraeulein",
+        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3434f8c7-fe55-475a-b748-62f60015d644-profile_image-300x300.png",
+        "value": 1360
+      },
+      {
         "login": "mr_galaxy",
         "name": "MR_Galaxy",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/mr_galaxy-profile_image-33c07b150d33afd8-300x300.jpeg",
         "value": 963
-      },
-      {
-        "login": "das_wildfraeulein",
-        "name": "das_wildfraeulein",
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3434f8c7-fe55-475a-b748-62f60015d644-profile_image-300x300.png",
-        "value": 860
       },
       {
         "login": "nouga26",
@@ -201,8 +201,8 @@
     ]
   },
   "followers": {
-    "total": 406,
-    "lastWeek": 8,
+    "total": 407,
+    "lastWeek": 9,
     "top": [
       {
         "login": "vollkrasses",

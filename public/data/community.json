@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-11-30T23:55:12+01:00",
+  "updatedAt": "2026-12-01T23:37:03+01:00",
   "watchtime": {
-    "seconds": 29514180,
-    "viewers": 1942,
+    "seconds": 29633220,
+    "viewers": 1943,
     "top": [
       {
         "login": "vollkrasses",
         "name": "vollkrasses",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/97039414-c087-49c3-8a7a-1e9fed9aaf8d-profile_image-300x300.png",
-        "value": 2885640
+        "value": 2897520
       },
       {
         "login": "lenamelody",
         "name": "LenaMelody",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/e4b9e311-271c-4fa7-a5c3-37af00b57089-profile_image-300x300.png",
-        "value": 2745240
+        "value": 2761320
       },
       {
         "login": "red_deevil",
         "name": "red_deevil",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/50054dfe-3f56-4df6-a27d-c7bff9c8bb7a-profile_image-300x300.png",
-        "value": 1516620
+        "value": 1527060
       },
       {
         "login": "pierreliusmaximus",
@@ -32,13 +32,13 @@
         "login": "headman_666",
         "name": "headman_666",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/41884fb4-1f06-4dc4-9c13-b90590178ddd-profile_image-300x300.jpeg",
-        "value": 1442160
+        "value": 1456140
       },
       {
         "login": "lynox97",
         "name": "Lynox97",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/6e97e9f6-e68f-4486-85ab-ebe6abfbcf35-profile_image-300x300.png",
-        "value": 1433700
+        "value": 1434000
       },
       {
         "login": "fabyshi",
@@ -50,19 +50,19 @@
         "login": "phoebe_coma",
         "name": "phoebe_coma",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/e70a0974-3bf0-43bf-a2f5-b2c97f2e8588-profile_image-300x300.png",
-        "value": 1216080
+        "value": 1223880
       },
       {
         "login": "schlenki",
         "name": "Schlenki",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/1c96c6da-3133-4bdb-9b11-5727ffbb81ff-profile_image-300x300.png",
-        "value": 922680
+        "value": 925080
       },
       {
         "login": "das_wildfraeulein",
         "name": "das_wildfraeulein",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3434f8c7-fe55-475a-b748-62f60015d644-profile_image-300x300.png",
-        "value": 597420
+        "value": 598740
       }
     ]
   },
@@ -192,26 +192,26 @@
     ]
   },
   "checkins": {
-    "count": 772,
+    "count": 777,
     "people": 24,
     "top": [
       {
         "login": "vollkrasses",
         "name": "vollkrasses",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/97039414-c087-49c3-8a7a-1e9fed9aaf8d-profile_image-300x300.png",
-        "value": 131
+        "value": 132
       },
       {
         "login": "lenamelody",
         "name": "LenaMelody",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/e4b9e311-271c-4fa7-a5c3-37af00b57089-profile_image-300x300.png",
-        "value": 123
+        "value": 124
       },
       {
         "login": "red_deevil",
         "name": "red_deevil",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/50054dfe-3f56-4df6-a27d-c7bff9c8bb7a-profile_image-300x300.png",
-        "value": 121
+        "value": 122
       },
       {
         "login": "schlenki",
@@ -229,7 +229,7 @@
         "login": "phoebe_coma",
         "name": "phoebe_coma",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/e70a0974-3bf0-43bf-a2f5-b2c97f2e8588-profile_image-300x300.png",
-        "value": 54
+        "value": 55
       },
       {
         "login": "fabyshi",
@@ -258,7 +258,7 @@
     ]
   },
   "songs": {
-    "requests": 280,
+    "requests": 282,
     "requesters": 15,
     "different": 187,
     "top": [
@@ -266,7 +266,7 @@
         "login": "lenamelody",
         "name": "LenaMelody",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/e4b9e311-271c-4fa7-a5c3-37af00b57089-profile_image-300x300.png",
-        "value": 110
+        "value": 112
       },
       {
         "login": "damagebutter",
@@ -332,7 +332,7 @@
       {
         "name": "Ching Cheng Hanji",
         "artists": "Memegod",
-        "value": 12
+        "value": 13
       },
       {
         "name": "Rush In Hardstyle",
@@ -370,8 +370,8 @@
         "value": 3
       },
       {
-        "name": "Levan Polkka",
-        "artists": "Braaheim, Den BB",
+        "name": "Kamaz",
+        "artists": "DJ Blyatman, dlb",
         "value": 3
       }
     ]

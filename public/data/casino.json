@@ -1,10 +1,12 @@
 {
-  "updatedAt": "2026-11-30T23:55:12+01:00",
+  "updatedAt": "2026-12-01T23:37:03+01:00",
   "roulette": {
-    "rounds": 19,
-    "wagered": 505909,
-    "paidOut": 611966,
+    "rounds": 21,
+    "wagered": 508509,
+    "paidOut": 620566,
     "lastNumbers": [
+      15,
+      3,
       12,
       34,
       14,
@@ -14,11 +16,15 @@
       0,
       12,
       31,
-      35,
-      11,
-      34
+      35
     ],
     "top": [
+      {
+        "login": "therealslimotter",
+        "name": "therealslimotter",
+        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/387be9cd-dde7-4c84-bd62-5e6a609a70e8-profile_image-300x300.png",
+        "value": 4500
+      },
       {
         "login": "red_deevil",
         "name": "red_deevil",
@@ -41,7 +47,7 @@
         "login": "relativwolf",
         "name": "RelativWolf",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/09c790a1-1cc0-42ac-8357-89712b711341-profile_image-300x300.png",
-        "value": -3000
+        "value": -1500
       },
       {
         "login": "damagebutter",
@@ -52,11 +58,11 @@
     ]
   },
   "blackjack": {
-    "hands": 19,
-    "won": 6,
+    "hands": 23,
+    "won": 9,
     "blackjacks": 0,
-    "wagered": 231002,
-    "paidOut": 209000,
+    "wagered": 235002,
+    "paidOut": 215000,
     "top": [
       {
         "login": "vollkrasses",
@@ -80,21 +86,27 @@
         "login": "relativwolf",
         "name": "RelativWolf",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/09c790a1-1cc0-42ac-8357-89712b711341-profile_image-300x300.png",
-        "value": -104000
+        "value": -102000
       }
     ]
   },
   "poker": {
-    "hands": 14,
+    "hands": 16,
     "won": 9,
-    "wagered": 202879,
+    "wagered": 205979,
     "paidOut": 190000,
     "top": [
       {
         "login": "relativwolf",
         "name": "RelativWolf",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/09c790a1-1cc0-42ac-8357-89712b711341-profile_image-300x300.png",
-        "value": 55000
+        "value": 52000
+      },
+      {
+        "login": "therealslimotter",
+        "name": "therealslimotter",
+        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/387be9cd-dde7-4c84-bd62-5e6a609a70e8-profile_image-300x300.png",
+        "value": -100
       },
       {
         "login": "vollkrasses",

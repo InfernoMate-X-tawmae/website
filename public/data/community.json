@@ -1,50 +1,50 @@
 {
-  "updatedAt": "2026-12-05T00:39:24+01:00",
+  "updatedAt": "2026-12-07T00:46:09+01:00",
   "watchtime": {
-    "seconds": 30102780,
-    "viewers": 1957,
+    "seconds": 30591720,
+    "viewers": 1975,
     "top": [
       {
         "login": "vollkrasses",
         "name": "vollkrasses",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/97039414-c087-49c3-8a7a-1e9fed9aaf8d-profile_image-300x300.png",
-        "value": 2947620
+        "value": 2981520
       },
       {
         "login": "lenamelody",
         "name": "LenaMelody",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/e4b9e311-271c-4fa7-a5c3-37af00b57089-profile_image-300x300.png",
-        "value": 2807160
+        "value": 2838780
       },
       {
         "login": "red_deevil",
         "name": "red_deevil",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/50054dfe-3f56-4df6-a27d-c7bff9c8bb7a-profile_image-300x300.png",
-        "value": 1552920
+        "value": 1564140
       },
       {
         "login": "headman_666",
         "name": "headman_666",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/41884fb4-1f06-4dc4-9c13-b90590178ddd-profile_image-300x300.jpeg",
-        "value": 1503120
-      },
-      {
-        "login": "pierreliusmaximus",
-        "name": "PierreliusMaximus",
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/ad3126fd-fa95-411c-9b38-3b866a63a9a4-profile_image-300x300.png",
-        "value": 1468680
+        "value": 1536960
       },
       {
         "login": "lynox97",
         "name": "Lynox97",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/6e97e9f6-e68f-4486-85ab-ebe6abfbcf35-profile_image-300x300.png",
-        "value": 1451040
+        "value": 1480980
+      },
+      {
+        "login": "pierreliusmaximus",
+        "name": "PierreliusMaximus",
+        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/ad3126fd-fa95-411c-9b38-3b866a63a9a4-profile_image-300x300.png",
+        "value": 1468800
       },
       {
         "login": "phoebe_coma",
         "name": "phoebe_coma",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/e70a0974-3bf0-43bf-a2f5-b2c97f2e8588-profile_image-300x300.png",
-        "value": 1260960
+        "value": 1290480
       },
       {
         "login": "fabyshi",
@@ -56,13 +56,13 @@
         "login": "schlenki",
         "name": "Schlenki",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/1c96c6da-3133-4bdb-9b11-5727ffbb81ff-profile_image-300x300.png",
-        "value": 930540
+        "value": 946740
       },
       {
         "login": "das_wildfraeulein",
         "name": "das_wildfraeulein",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3434f8c7-fe55-475a-b748-62f60015d644-profile_image-300x300.png",
-        "value": 598860
+        "value": 603780
       }
     ]
   },
@@ -134,9 +134,9 @@
     ]
   },
   "slots": {
-    "spins": 0,
+    "spins": 7,
     "wins": 0,
-    "wagered": 0,
+    "wagered": 3500,
     "paidOut": 0,
     "biggestWin": 0,
     "top": []
@@ -192,26 +192,26 @@
     ]
   },
   "checkins": {
-    "count": 797,
+    "count": 807,
     "people": 24,
     "top": [
       {
         "login": "vollkrasses",
         "name": "vollkrasses",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/97039414-c087-49c3-8a7a-1e9fed9aaf8d-profile_image-300x300.png",
-        "value": 135
+        "value": 137
       },
       {
         "login": "lenamelody",
         "name": "LenaMelody",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/e4b9e311-271c-4fa7-a5c3-37af00b57089-profile_image-300x300.png",
-        "value": 127
+        "value": 129
       },
       {
         "login": "red_deevil",
         "name": "red_deevil",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/50054dfe-3f56-4df6-a27d-c7bff9c8bb7a-profile_image-300x300.png",
-        "value": 125
+        "value": 127
       },
       {
         "login": "schlenki",
@@ -223,13 +223,13 @@
         "login": "damagebutter",
         "name": "Damagebutter",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/743b7fff-1458-4131-900b-39a24d22d64d-profile_image-300x300.jpeg",
-        "value": 62
+        "value": 63
       },
       {
         "login": "phoebe_coma",
         "name": "phoebe_coma",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/e70a0974-3bf0-43bf-a2f5-b2c97f2e8588-profile_image-300x300.png",
-        "value": 58
+        "value": 59
       },
       {
         "login": "fabyshi",
@@ -258,9 +258,9 @@
     ]
   },
   "songs": {
-    "requests": 291,
+    "requests": 294,
     "requesters": 15,
-    "different": 191,
+    "different": 193,
     "top": [
       {
         "login": "lenamelody",
@@ -272,13 +272,13 @@
         "login": "damagebutter",
         "name": "Damagebutter",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/743b7fff-1458-4131-900b-39a24d22d64d-profile_image-300x300.jpeg",
-        "value": 43
+        "value": 44
       },
       {
         "login": "vollkrasses",
         "name": "vollkrasses",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/97039414-c087-49c3-8a7a-1e9fed9aaf8d-profile_image-300x300.png",
-        "value": 31
+        "value": 33
       },
       {
         "login": "red_deevil",
@@ -355,6 +355,11 @@
         "value": 4
       },
       {
+        "name": "IN GEWAHRSAM!",
+        "artists": "Hänno",
+        "value": 4
+      },
+      {
         "name": "Kamaz",
         "artists": "DJ Blyatman, dlb",
         "value": 4
@@ -363,11 +368,6 @@
         "name": "Mah Na Mah Na",
         "artists": "Mahna Mahna, Sesame Street",
         "value": 4
-      },
-      {
-        "name": "IN GEWAHRSAM!",
-        "artists": "Hänno",
-        "value": 3
       },
       {
         "name": "Kamaz",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T00:39:24+01:00",
+  "updatedAt": "2026-12-07T00:46:09+01:00",
   "pointsName": "GAMBA Coins",
   "leaderboards": {
     "current": [
@@ -9,7 +9,7 @@
         "login": "vollkrasses",
         "name": "vollkrasses",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/97039414-c087-49c3-8a7a-1e9fed9aaf8d-profile_image-300x300.png",
-        "points": 856546
+        "points": 865221
       },
       {
         "rank": 2,
@@ -17,7 +17,7 @@
         "login": "lenamelody",
         "name": "LenaMelody",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/e4b9e311-271c-4fa7-a5c3-37af00b57089-profile_image-300x300.png",
-        "points": 802218
+        "points": 810223
       },
       {
         "rank": 3,
@@ -25,7 +25,7 @@
         "login": "red_deevil",
         "name": "red_deevil",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/50054dfe-3f56-4df6-a27d-c7bff9c8bb7a-profile_image-300x300.png",
-        "points": 509659
+        "points": 513499
       },
       {
         "rank": 4,
@@ -33,7 +33,7 @@
         "login": "headman_666",
         "name": "headman_666",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/41884fb4-1f06-4dc4-9c13-b90590178ddd-profile_image-300x300.jpeg",
-        "points": 250520
+        "points": 256160
       },
       {
         "rank": 5,
@@ -41,7 +41,7 @@
         "login": "lynox97",
         "name": "Lynox97",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/6e97e9f6-e68f-4486-85ab-ebe6abfbcf35-profile_image-300x300.png",
-        "points": 243960
+        "points": 248950
       },
       {
         "rank": 6,
@@ -49,7 +49,7 @@
         "login": "pierreliusmaximus",
         "name": "PierreliusMaximus",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/ad3126fd-fa95-411c-9b38-3b866a63a9a4-profile_image-300x300.png",
-        "points": 229853
+        "points": 230223
       },
       {
         "rank": 7,
@@ -57,7 +57,7 @@
         "login": "phoebe_coma",
         "name": "phoebe_coma",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/e70a0974-3bf0-43bf-a2f5-b2c97f2e8588-profile_image-300x300.png",
-        "points": 204109
+        "points": 209729
       },
       {
         "rank": 8,
@@ -65,7 +65,7 @@
         "login": "schlenki",
         "name": "Schlenki",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/1c96c6da-3133-4bdb-9b11-5727ffbb81ff-profile_image-300x300.png",
-        "points": 179490
+        "points": 182190
       },
       {
         "rank": 9,
@@ -81,118 +81,61 @@
         "login": "das_wildfraeulein",
         "name": "das_wildfraeulein",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3434f8c7-fe55-475a-b748-62f60015d644-profile_image-300x300.png",
-        "points": 114330
+        "points": 115700
       }
     ],
-    "week": [
-      {
-        "rank": 1,
-        "userId": "107655116",
-        "login": "vollkrasses",
-        "name": "vollkrasses",
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/97039414-c087-49c3-8a7a-1e9fed9aaf8d-profile_image-300x300.png",
-        "points": 26234
-      },
-      {
-        "rank": 2,
-        "userId": "138663207",
-        "login": "lenamelody",
-        "name": "LenaMelody",
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/e4b9e311-271c-4fa7-a5c3-37af00b57089-profile_image-300x300.png",
-        "points": 24470
-      },
-      {
-        "rank": 3,
-        "userId": "509514463",
-        "login": "red_deevil",
-        "name": "red_deevil",
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/50054dfe-3f56-4df6-a27d-c7bff9c8bb7a-profile_image-300x300.png",
-        "points": 18583
-      },
-      {
-        "rank": 4,
-        "userId": "107593259",
-        "login": "headman_666",
-        "name": "headman_666",
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/41884fb4-1f06-4dc4-9c13-b90590178ddd-profile_image-300x300.jpeg",
-        "points": 12980
-      },
-      {
-        "rank": 5,
-        "userId": "83455000",
-        "login": "therealslimotter",
-        "name": "therealslimotter",
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/387be9cd-dde7-4c84-bd62-5e6a609a70e8-profile_image-300x300.png",
-        "points": 12731
-      },
-      {
-        "rank": 6,
-        "userId": "126016398",
-        "login": "ihugooo",
-        "name": "ihugooo",
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/efda0f92-23f0-477b-b230-2a3faf16bae3-profile_image-300x300.png",
-        "points": 12260
-      },
-      {
-        "rank": 7,
-        "userId": "134777026",
-        "login": "relativwolf",
-        "name": "RelativWolf",
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/09c790a1-1cc0-42ac-8357-89712b711341-profile_image-300x300.png",
-        "points": 10470
-      },
-      {
-        "rank": 8,
-        "userId": "167643924",
-        "login": "phoebe_coma",
-        "name": "phoebe_coma",
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/e70a0974-3bf0-43bf-a2f5-b2c97f2e8588-profile_image-300x300.png",
-        "points": 9420
-      },
-      {
-        "rank": 9,
-        "userId": "409740903",
-        "login": "cavecanem007",
-        "name": "cavecanem007",
-        "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/13e5fa74-defa-11e9-809c-784f43822e80-profile_image-300x300.png",
-        "points": 8920
-      },
-      {
-        "rank": 10,
-        "userId": "49472582",
-        "login": "damagebutter",
-        "name": "Damagebutter",
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/743b7fff-1458-4131-900b-39a24d22d64d-profile_image-300x300.jpeg",
-        "points": 5280
-      }
-    ],
+    "week": [],
     "month": [
       {
         "rank": 1,
-        "userId": "138663207",
-        "login": "lenamelody",
-        "name": "LenaMelody",
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/e4b9e311-271c-4fa7-a5c3-37af00b57089-profile_image-300x300.png",
-        "points": 19255
-      },
-      {
-        "rank": 2,
         "userId": "107655116",
         "login": "vollkrasses",
         "name": "vollkrasses",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/97039414-c087-49c3-8a7a-1e9fed9aaf8d-profile_image-300x300.png",
-        "points": 19237
+        "points": 27912
+      },
+      {
+        "rank": 2,
+        "userId": "138663207",
+        "login": "lenamelody",
+        "name": "LenaMelody",
+        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/e4b9e311-271c-4fa7-a5c3-37af00b57089-profile_image-300x300.png",
+        "points": 27260
       },
       {
         "rank": 3,
+        "userId": "126016398",
+        "login": "ihugooo",
+        "name": "ihugooo",
+        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/efda0f92-23f0-477b-b230-2a3faf16bae3-profile_image-300x300.png",
+        "points": 17960
+      },
+      {
+        "rank": 4,
         "userId": "509514463",
         "login": "red_deevil",
         "name": "red_deevil",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/50054dfe-3f56-4df6-a27d-c7bff9c8bb7a-profile_image-300x300.png",
-        "points": 14045
+        "points": 17885
       },
       {
-        "rank": 4,
+        "rank": 5,
+        "userId": "107593259",
+        "login": "headman_666",
+        "name": "headman_666",
+        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/41884fb4-1f06-4dc4-9c13-b90590178ddd-profile_image-300x300.jpeg",
+        "points": 15800
+      },
+      {
+        "rank": 6,
+        "userId": "167643924",
+        "login": "phoebe_coma",
+        "name": "phoebe_coma",
+        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/e70a0974-3bf0-43bf-a2f5-b2c97f2e8588-profile_image-300x300.png",
+        "points": 13400
+      },
+      {
+        "rank": 7,
         "userId": "83455000",
         "login": "therealslimotter",
         "name": "therealslimotter",
@@ -200,52 +143,28 @@
         "points": 12731
       },
       {
-        "rank": 5,
-        "userId": "126016398",
-        "login": "ihugooo",
-        "name": "ihugooo",
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/efda0f92-23f0-477b-b230-2a3faf16bae3-profile_image-300x300.png",
-        "points": 12260
-      },
-      {
-        "rank": 6,
-        "userId": "107593259",
-        "login": "headman_666",
-        "name": "headman_666",
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/41884fb4-1f06-4dc4-9c13-b90590178ddd-profile_image-300x300.jpeg",
-        "points": 10160
-      },
-      {
-        "rank": 7,
-        "userId": "134777026",
-        "login": "relativwolf",
-        "name": "RelativWolf",
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/09c790a1-1cc0-42ac-8357-89712b711341-profile_image-300x300.png",
-        "points": 8910
-      },
-      {
         "rank": 8,
-        "userId": "167643924",
-        "login": "phoebe_coma",
-        "name": "phoebe_coma",
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/e70a0974-3bf0-43bf-a2f5-b2c97f2e8588-profile_image-300x300.png",
-        "points": 7780
-      },
-      {
-        "rank": 9,
         "userId": "409740903",
         "login": "cavecanem007",
         "name": "cavecanem007",
         "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/13e5fa74-defa-11e9-809c-784f43822e80-profile_image-300x300.png",
-        "points": 6550
+        "points": 11120
+      },
+      {
+        "rank": 9,
+        "userId": "134777026",
+        "login": "relativwolf",
+        "name": "RelativWolf",
+        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/09c790a1-1cc0-42ac-8357-89712b711341-profile_image-300x300.png",
+        "points": 9780
       },
       {
         "rank": 10,
-        "userId": "1418681478",
-        "login": "blacksnowflake566",
-        "name": "blacksnowflake566",
-        "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/cdd517fe-def4-11e9-948e-784f43822e80-profile_image-300x300.png",
-        "points": 4700
+        "userId": "133617601",
+        "login": "lynox97",
+        "name": "Lynox97",
+        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/6e97e9f6-e68f-4486-85ab-ebe6abfbcf35-profile_image-300x300.png",
+        "points": 7880
       }
     ]
   }

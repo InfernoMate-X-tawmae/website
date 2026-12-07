@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:46:09+01:00",
+  "updatedAt": "2026-12-07T23:41:11+01:00",
   "subs": {
     "total": 18,
     "tier1": 18,
@@ -201,8 +201,8 @@
     ]
   },
   "followers": {
-    "total": 406,
-    "lastWeek": 4,
+    "total": 405,
+    "lastWeek": 1,
     "top": [
       {
         "login": "vollkrasses",

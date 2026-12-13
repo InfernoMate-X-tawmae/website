@@ -1,50 +1,50 @@
 {
-  "updatedAt": "2026-12-13T17:44:54+01:00",
+  "updatedAt": "2026-12-13T23:09:54+01:00",
   "watchtime": {
-    "seconds": 31450680,
-    "viewers": 1999,
+    "seconds": 31589580,
+    "viewers": 2003,
     "top": [
       {
         "login": "vollkrasses",
         "name": "vollkrasses",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/97039414-c087-49c3-8a7a-1e9fed9aaf8d-profile_image-300x300.png",
-        "value": 3072840
+        "value": 3087240
       },
       {
         "login": "lenamelody",
         "name": "LenaMelody",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/e4b9e311-271c-4fa7-a5c3-37af00b57089-profile_image-300x300.png",
-        "value": 2920200
+        "value": 2933940
       },
       {
         "login": "headman_666",
         "name": "headman_666",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/41884fb4-1f06-4dc4-9c13-b90590178ddd-profile_image-300x300.jpeg",
-        "value": 1630200
+        "value": 1639740
       },
       {
         "login": "red_deevil",
         "name": "red_deevil",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/50054dfe-3f56-4df6-a27d-c7bff9c8bb7a-profile_image-300x300.png",
-        "value": 1589220
+        "value": 1592160
       },
       {
         "login": "lynox97",
         "name": "Lynox97",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/6e97e9f6-e68f-4486-85ab-ebe6abfbcf35-profile_image-300x300.png",
-        "value": 1521000
+        "value": 1536060
       },
       {
         "login": "pierreliusmaximus",
         "name": "PierreliusMaximus",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/ad3126fd-fa95-411c-9b38-3b866a63a9a4-profile_image-300x300.png",
-        "value": 1499220
+        "value": 1503780
       },
       {
         "login": "phoebe_coma",
         "name": "phoebe_coma",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/e70a0974-3bf0-43bf-a2f5-b2c97f2e8588-profile_image-300x300.png",
-        "value": 1334280
+        "value": 1343700
       },
       {
         "login": "fabyshi",
@@ -56,13 +56,13 @@
         "login": "schlenki",
         "name": "Schlenki",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/1c96c6da-3133-4bdb-9b11-5727ffbb81ff-profile_image-300x300.png",
-        "value": 976800
+        "value": 986760
       },
       {
         "login": "das_wildfraeulein",
         "name": "das_wildfraeulein",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3434f8c7-fe55-475a-b748-62f60015d644-profile_image-300x300.png",
-        "value": 603780
+        "value": 604560
       }
     ]
   },
@@ -192,26 +192,26 @@
     ]
   },
   "checkins": {
-    "count": 836,
+    "count": 840,
     "people": 24,
     "top": [
       {
         "login": "vollkrasses",
         "name": "vollkrasses",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/97039414-c087-49c3-8a7a-1e9fed9aaf8d-profile_image-300x300.png",
-        "value": 142
+        "value": 143
       },
       {
         "login": "lenamelody",
         "name": "LenaMelody",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/e4b9e311-271c-4fa7-a5c3-37af00b57089-profile_image-300x300.png",
-        "value": 134
+        "value": 135
       },
       {
         "login": "red_deevil",
         "name": "red_deevil",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/50054dfe-3f56-4df6-a27d-c7bff9c8bb7a-profile_image-300x300.png",
-        "value": 132
+        "value": 133
       },
       {
         "login": "schlenki",

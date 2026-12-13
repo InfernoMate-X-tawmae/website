@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T17:44:54+01:00",
+  "updatedAt": "2026-12-13T23:09:54+01:00",
   "subs": {
     "total": 17,
     "tier1": 17,
@@ -136,19 +136,19 @@
     ]
   },
   "bits": {
-    "topTotal": 9196,
+    "topTotal": 9996,
     "top": [
+      {
+        "login": "das_wildfraeulein",
+        "name": "das_wildfraeulein",
+        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3434f8c7-fe55-475a-b748-62f60015d644-profile_image-300x300.png",
+        "value": 2610
+      },
       {
         "login": "ihugooo",
         "name": "ihugooo",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/efda0f92-23f0-477b-b230-2a3faf16bae3-profile_image-300x300.png",
         "value": 2100
-      },
-      {
-        "login": "das_wildfraeulein",
-        "name": "das_wildfraeulein",
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3434f8c7-fe55-475a-b748-62f60015d644-profile_image-300x300.png",
-        "value": 1810
       },
       {
         "login": "mr_galaxy",
@@ -202,7 +202,7 @@
   },
   "followers": {
     "total": 406,
-    "lastWeek": 2,
+    "lastWeek": 3,
     "top": [
       {
         "login": "vollkrasses",

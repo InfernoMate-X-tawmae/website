@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-13T23:09:54+01:00",
+  "updatedAt": "2026-12-15T02:46:25+01:00",
   "watchtime": {
-    "seconds": 31589580,
-    "viewers": 2003,
+    "seconds": 31708560,
+    "viewers": 2008,
     "top": [
       {
         "login": "vollkrasses",
         "name": "vollkrasses",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/97039414-c087-49c3-8a7a-1e9fed9aaf8d-profile_image-300x300.png",
-        "value": 3087240
+        "value": 3102420
       },
       {
         "login": "lenamelody",
@@ -20,19 +20,19 @@
         "login": "headman_666",
         "name": "headman_666",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/41884fb4-1f06-4dc4-9c13-b90590178ddd-profile_image-300x300.jpeg",
-        "value": 1639740
+        "value": 1654920
       },
       {
         "login": "red_deevil",
         "name": "red_deevil",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/50054dfe-3f56-4df6-a27d-c7bff9c8bb7a-profile_image-300x300.png",
-        "value": 1592160
+        "value": 1599120
       },
       {
         "login": "lynox97",
         "name": "Lynox97",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/6e97e9f6-e68f-4486-85ab-ebe6abfbcf35-profile_image-300x300.png",
-        "value": 1536060
+        "value": 1546920
       },
       {
         "login": "pierreliusmaximus",
@@ -56,7 +56,7 @@
         "login": "schlenki",
         "name": "Schlenki",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/1c96c6da-3133-4bdb-9b11-5727ffbb81ff-profile_image-300x300.png",
-        "value": 986760
+        "value": 992880
       },
       {
         "login": "das_wildfraeulein",
@@ -192,14 +192,14 @@
     ]
   },
   "checkins": {
-    "count": 840,
+    "count": 843,
     "people": 24,
     "top": [
       {
         "login": "vollkrasses",
         "name": "vollkrasses",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/97039414-c087-49c3-8a7a-1e9fed9aaf8d-profile_image-300x300.png",
-        "value": 143
+        "value": 144
       },
       {
         "login": "lenamelody",
@@ -211,7 +211,7 @@
         "login": "red_deevil",
         "name": "red_deevil",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/50054dfe-3f56-4df6-a27d-c7bff9c8bb7a-profile_image-300x300.png",
-        "value": 133
+        "value": 134
       },
       {
         "login": "schlenki",

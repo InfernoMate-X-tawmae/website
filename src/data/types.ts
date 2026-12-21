@@ -61,6 +61,13 @@ export interface PlayerStats extends PlayerIndexEntry {
   blackjack: { hands: number; wins: number; blackjacks: number; wagered: number; paidOut: number; best: number } | null;
   poker: { hands: number; wins: number; wagered: number; paidOut: number; best: number; bestHand: string } | null;
   twitch: PlayerTwitch | null;
+  youtube?: PlayerYouTube | null;
+}
+
+export interface PlayerYouTube {
+  memberMonths: number;
+  giftedMembers: number;
+  superChats: number;
 }
 
 export interface PlayerTwitch {
@@ -78,6 +85,16 @@ export interface TwitchData {
   bits: { topTotal: number; top: TopRow[] };
   followers: { total: number; lastWeek: number; top: TopRow[] };
 }
+
+export interface YouTubeData {
+  updatedAt: string;
+  channel: { subscribers: number; views: number; videos: number };
+  viewers: { total: number; seconds: number; top: TopRow[] };
+  members: { total: number; top: TopRow[] };
+  gifts: { total: number; gifters: number; top: TopRow[] };
+  superChats: { total: number; people: number; top: TopRow[] };
+}
+
 
 export interface CommandEntry {
   group: string;

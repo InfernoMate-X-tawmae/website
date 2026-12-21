@@ -22,6 +22,8 @@
   --color-roulette-red: #c1121f;
   --color-roulette-black: #141419;
   --color-roulette-green: #1e7a46;
+  --color-twitch: #a970ff;
+  --color-youtube: #ff4e45;
 
   --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
 }

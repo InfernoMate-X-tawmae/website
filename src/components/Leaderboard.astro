@@ -1,5 +1,6 @@
 ---
 import Avatar from './Avatar.astro';
+import Platform from './Platform.astro';
 import { fmt, url } from '../lib/format';
 import type { LoyaltyData } from '../data/types';
 
@@ -54,8 +55,9 @@ const tabs: { key: keyof LoyaltyData['leaderboards']; label: string; caption: st
                 <span class:list={['display num hidden text-8xl md:block', r.rank === 1 ? 'text-ember' : 'text-white/20']} aria-hidden="true">{r.rank}</span>
               </div>
               <div class="min-w-0 flex-1">
-                <p class="truncate text-lg font-bold md:mt-5 md:text-xl">
-                  <span class="mr-1 text-white/45 md:sr-only">{r.rank}.</span><a href={url(`spieler/?name=${encodeURIComponent(r.login)}`)} class="transition-colors hover:text-ember-light">{r.name}</a>
+                <p class="flex items-center gap-2 text-lg font-bold md:mt-5 md:text-xl">
+                  <span class="truncate"><span class="mr-1 text-white/45 md:sr-only">{r.rank}.</span><a href={url(`spieler/?name=${encodeURIComponent(r.login)}`)} class="transition-colors hover:text-ember-light">{r.name}</a></span>
+                  <Platform login={r.login} class="size-4" />
                 </p>
                 <p class="mt-1 flex items-baseline gap-2">
                   <span class="display num text-4xl md:text-5xl">{fmt(r.points)}</span>
@@ -71,7 +73,10 @@ const tabs: { key: keyof LoyaltyData['leaderboards']; label: string; caption: st
             <li class="grid grid-cols-[2.25rem_2.25rem_minmax(0,1fr)_auto] items-center gap-x-3 border-b border-white/10 py-2.5 sm:grid-cols-[3rem_2.25rem_minmax(0,13rem)_minmax(0,1fr)_auto] sm:gap-x-5">
               <span class="display num text-2xl text-white/40">{r.rank}</span>
               <Avatar src={r.avatar} name={r.name} size={36} class="size-9 text-sm" />
-              <a href={url(`spieler/?name=${encodeURIComponent(r.login)}`)} class="truncate py-1.5 font-semibold transition-colors hover:text-ember-light">{r.name}</a>
+              <span class="flex min-w-0 items-center gap-1.5">
+                <a href={url(`spieler/?name=${encodeURIComponent(r.login)}`)} class="truncate py-1.5 font-semibold transition-colors hover:text-ember-light">{r.name}</a>
+                <Platform login={r.login} />
+              </span>
               <span class="hidden h-2 bg-white/[0.06] sm:block" aria-hidden="true">
                 <span class="bar block h-full bg-ember" style={`width:${Math.max(3, (r.points / max) * 100)}%;--i:${j}`}></span>
               </span>

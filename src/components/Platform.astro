@@ -1,0 +1,20 @@
+---
+import Twitch from '~icons/simple-icons/twitch';
+import YouTube from '~icons/simple-icons/youtube';
+
+interface Props {
+  login: string;
+  class?: string;
+}
+
+const { login, class: className = 'size-3.5' } = Astro.props;
+// YouTube-Logins beginnen mit "yt-", Twitch-Logins können keinen Bindestrich enthalten
+const youTube = login.startsWith('yt-');
+const label = youTube ? 'YouTube' : 'Twitch';
+const Icon = youTube ? YouTube : Twitch;
+---
+
+<span class:list={['inline-flex shrink-0', youTube ? 'text-youtube' : 'text-twitch']} title={label}>
+  <Icon class={className} aria-hidden="true" />
+  <span class="sr-only">({label})</span>
+</span>

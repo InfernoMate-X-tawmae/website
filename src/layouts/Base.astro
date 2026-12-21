@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import flame from '../assets/brand/flame.webp';
+import Snow from '../components/Snow.astro';
 
 interface Props {
   title?: string;
@@ -28,5 +29,6 @@ const {
   </head>
   <body class="min-h-dvh">
     <slot />
+    <Snow />
   </body>
 </html>

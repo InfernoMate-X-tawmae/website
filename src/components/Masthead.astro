@@ -4,6 +4,7 @@ import Twitch from '~icons/simple-icons/twitch';
 import Discord from '~icons/simple-icons/discord';
 import SocialIcon from './SocialIcon.astro';
 import Avatar from './Avatar.astro';
+import Platform from './Platform.astro';
 import { site, socials } from '../data/site';
 import { fmt, fmtStamp } from '../lib/format';
 import type { LoyaltyData } from '../data/types';
@@ -57,7 +58,7 @@ const listed = socials.filter((s) => s.id !== 'twitch' && s.id !== 'discord');
           <div class="mb-5 flex items-center gap-4">
             <Avatar src={leader.avatar} name={leader.name} size={72} lazy={false} class="size-[4.5rem] text-2xl ring-[3px] ring-ember" />
             <div class="min-w-0">
-              <p class="truncate text-xl font-bold">{leader.name}</p>
+              <p class="flex items-center gap-2 text-xl font-bold"><span class="truncate">{leader.name}</span><Platform login={leader.login} class="size-4" /></p>
               <p class="mt-1 flex items-baseline gap-2">
                 <span class="display num text-5xl">{fmt(leader.points)}</span>
                 <span class="text-sm text-white/55">{leaderUnit}</span>

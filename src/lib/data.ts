@@ -1,6 +1,6 @@
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import type { CasinoData, CommandsData, CommunityData, GamesData, LoyaltyData, PlayerIndexEntry, TwitchData } from '../data/types';
+import type { CasinoData, CommandsData, CommunityData, GamesData, LoyaltyData, PlayerIndexEntry, TwitchData, YouTubeData } from '../data/types';
 
 const dir = join(process.cwd(), 'public', 'data');
 
@@ -26,6 +26,14 @@ const empty = {
     bits: { topTotal: 0, top: [] },
     followers: { total: 0, lastWeek: 0, top: [] },
   } satisfies TwitchData,
+  'youtube.json': {
+    updatedAt: '',
+    channel: { subscribers: 0, views: 0, videos: 0 },
+    viewers: { total: 0, seconds: 0, top: [] },
+    members: { total: 0, top: [] },
+    gifts: { total: 0, gifters: 0, top: [] },
+    superChats: { total: 0, people: 0, top: [] },
+  } satisfies YouTubeData,
   'commands.json': { updatedAt: '', commands: [] } satisfies CommandsData,
   'community.json': {
     updatedAt: '',

@@ -77,6 +77,9 @@ const panels: {
   },
 ];
 const shown = panels.filter((g) => g.count > 0);
+// Zählt auf, was im Bereich gerade zu sehen ist
+const names = shown.map((g) => (g.key === 'geschenke' ? 'Geschenke' : g.name));
+const intro = new Intl.ListFormat('de-DE').format(shown.length === 1 && shown[0].key === 'abos' ? ['Abonnenten', 'Aufrufe', 'Videos'] : names);
 ---
 
 {shown.length > 0 && (
@@ -85,7 +88,7 @@ const shown = panels.filter((g) => g.count > 0);
   <div class="mx-auto max-w-[76rem] px-4 py-20 sm:px-6 sm:py-28">
     <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-3">
       <h2 id="youtube" class="display flex items-center gap-[0.22em] text-6xl sm:text-7xl"><YouTube class="size-[0.75em] shrink-0 text-youtube" aria-hidden="true" />YouTube</h2>
-      <p class="flex items-center gap-2 text-white/60"><YouTube class="size-4" aria-hidden="true" /> Alles aus den Streams auf YouTube</p>
+      <p class="flex items-center gap-2 text-white/60"><YouTube class="size-4 shrink-0" aria-hidden="true" /> {intro}</p>
     </div>
 
     <div class="mt-10 grid grid-cols-1 border-t border-white/15 lg:grid-cols-2">

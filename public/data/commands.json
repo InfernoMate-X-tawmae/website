@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T02:46:25+01:00",
+  "updatedAt": "2026-12-21T22:06:37+01:00",
   "commands": [
     {
       "group": "",
@@ -41,6 +41,112 @@
         "!shoutout"
       ],
       "mod": true
+    },
+    {
+      "group": "CASINO GAMES",
+      "name": "![CASINO GAMES] Blackjack Bet",
+      "triggers": [
+        "!blackjack"
+      ],
+      "mod": false
+    },
+    {
+      "group": "CASINO GAMES",
+      "name": "![CASINO GAMES] Poker Bet",
+      "triggers": [
+        "!poker"
+      ],
+      "mod": false
+    },
+    {
+      "group": "CASINO GAMES",
+      "name": "![CASINO GAMES] Roulette Bet",
+      "triggers": [
+        "!bet",
+        "!roulette",
+        "!setzen"
+      ],
+      "mod": false
+    },
+    {
+      "group": "CASINO GAMES",
+      "name": "[CASINO GAMES] Blackjack Double Down",
+      "triggers": [
+        "!double"
+      ],
+      "mod": false
+    },
+    {
+      "group": "CASINO GAMES",
+      "name": "[CASINO GAMES] Blackjack Hit",
+      "triggers": [
+        "!hit"
+      ],
+      "mod": false
+    },
+    {
+      "group": "CASINO GAMES",
+      "name": "[CASINO GAMES] Blackjack Split",
+      "triggers": [
+        "!split"
+      ],
+      "mod": false
+    },
+    {
+      "group": "CASINO GAMES",
+      "name": "[CASINO GAMES] Blackjack Stand",
+      "triggers": [
+        "!stand"
+      ],
+      "mod": false
+    },
+    {
+      "group": "CASINO GAMES",
+      "name": "[CASINO GAMES] Help",
+      "triggers": [
+        "!casino"
+      ],
+      "mod": false
+    },
+    {
+      "group": "CASINO GAMES",
+      "name": "[CASINO GAMES] Leaderboard",
+      "triggers": [
+        "!casinotop"
+      ],
+      "mod": false
+    },
+    {
+      "group": "CASINO GAMES",
+      "name": "[CASINO GAMES] My Bets",
+      "triggers": [
+        "!mybets"
+      ],
+      "mod": false
+    },
+    {
+      "group": "CASINO GAMES",
+      "name": "[CASINO GAMES] Poker Call",
+      "triggers": [
+        "!call"
+      ],
+      "mod": false
+    },
+    {
+      "group": "CASINO GAMES",
+      "name": "[CASINO GAMES] Poker Fold",
+      "triggers": [
+        "!fold"
+      ],
+      "mod": false
+    },
+    {
+      "group": "CASINO GAMES",
+      "name": "[CASINO GAMES] Stats",
+      "triggers": [
+        "!casinostats"
+      ],
+      "mod": false
     },
     {
       "group": "DYNAMIC TIMERS",
@@ -233,164 +339,6 @@
       "mod": true
     },
     {
-      "group": "INFERNOMATE CASINO",
-      "name": "Blackjack Bestenliste",
-      "triggers": [
-        "!blackjacktop"
-      ],
-      "mod": false
-    },
-    {
-      "group": "INFERNOMATE CASINO",
-      "name": "Blackjack Doppeln",
-      "triggers": [
-        "!doppeln",
-        "!double"
-      ],
-      "mod": false
-    },
-    {
-      "group": "INFERNOMATE CASINO",
-      "name": "Blackjack Hilfe",
-      "triggers": [
-        "!bjhilfe"
-      ],
-      "mod": false
-    },
-    {
-      "group": "INFERNOMATE CASINO",
-      "name": "Blackjack Karte",
-      "triggers": [
-        "!karte",
-        "!hit"
-      ],
-      "mod": false
-    },
-    {
-      "group": "INFERNOMATE CASINO",
-      "name": "Blackjack Setzen",
-      "triggers": [
-        "!blackjack"
-      ],
-      "mod": false
-    },
-    {
-      "group": "INFERNOMATE CASINO",
-      "name": "Blackjack Statistik",
-      "triggers": [
-        "!blackjackstats"
-      ],
-      "mod": false
-    },
-    {
-      "group": "INFERNOMATE CASINO",
-      "name": "Blackjack Stehen",
-      "triggers": [
-        "!stehen",
-        "!stand"
-      ],
-      "mod": false
-    },
-    {
-      "group": "INFERNOMATE CASINO",
-      "name": "Blackjack Teilen",
-      "triggers": [
-        "!teilen",
-        "!split"
-      ],
-      "mod": false
-    },
-    {
-      "group": "INFERNOMATE CASINO",
-      "name": "Poker Bestenliste",
-      "triggers": [
-        "!pokertop"
-      ],
-      "mod": false
-    },
-    {
-      "group": "INFERNOMATE CASINO",
-      "name": "Poker Call",
-      "triggers": [
-        "!call"
-      ],
-      "mod": false
-    },
-    {
-      "group": "INFERNOMATE CASINO",
-      "name": "Poker Fold",
-      "triggers": [
-        "!fold"
-      ],
-      "mod": false
-    },
-    {
-      "group": "INFERNOMATE CASINO",
-      "name": "Poker Hilfe",
-      "triggers": [
-        "!pokerhilfe"
-      ],
-      "mod": false
-    },
-    {
-      "group": "INFERNOMATE CASINO",
-      "name": "Poker Setzen",
-      "triggers": [
-        "!poker"
-      ],
-      "mod": false
-    },
-    {
-      "group": "INFERNOMATE CASINO",
-      "name": "Poker Statistik",
-      "triggers": [
-        "!pokerstats"
-      ],
-      "mod": false
-    },
-    {
-      "group": "INFERNOMATE CASINO",
-      "name": "Roulette Bestenliste",
-      "triggers": [
-        "!roulettetop"
-      ],
-      "mod": false
-    },
-    {
-      "group": "INFERNOMATE CASINO",
-      "name": "Roulette Hilfe",
-      "triggers": [
-        "!roulettehilfe"
-      ],
-      "mod": false
-    },
-    {
-      "group": "INFERNOMATE CASINO",
-      "name": "Roulette Meine Wetten",
-      "triggers": [
-        "!meinewetten"
-      ],
-      "mod": false
-    },
-    {
-      "group": "INFERNOMATE CASINO",
-      "name": "Roulette Setzen",
-      "triggers": [
-        "!bet",
-        "!roulette",
-        "!setzen"
-      ],
-      "mod": false
-    },
-    {
-      "group": "INFERNOMATE CASINO",
-      "name": "Roulette Statistik",
-      "triggers": [
-        "!roulettestats"
-      ],
-      "mod": false
-    },
-    {
       "group": "LOYALTY POINTS",
       "name": "[High or Low] - Cashout",
       "triggers": [
@@ -498,8 +446,7 @@
       "group": "LOYALTY POINTS",
       "name": "[LOYALTY POINTS] Gamble",
       "triggers": [
-        "!gamble",
-        "!roulette"
+        "!gamble"
       ],
       "mod": false
     },
@@ -1130,95 +1077,6 @@
         "!wrongsong"
       ],
       "mod": false
-    },
-    {
-      "group": "SUBATHON",
-      "name": "[SUBATHON] Add Event",
-      "triggers": [
-        "!subathonAddEvent",
-        "!subathonEventAdd"
-      ],
-      "mod": true
-    },
-    {
-      "group": "SUBATHON",
-      "name": "[SUBATHON] Add Time",
-      "triggers": [
-        "!subathonAddTime",
-        "!subathonTimeAdd"
-      ],
-      "mod": true
-    },
-    {
-      "group": "SUBATHON",
-      "name": "[SUBATHON] Contribute Loyalty Points",
-      "triggers": [
-        "!subathonContributePoints"
-      ],
-      "mod": false
-    },
-    {
-      "group": "SUBATHON",
-      "name": "[SUBATHON] End Happy Hour",
-      "triggers": [
-        "!subathonEndHappyHour"
-      ],
-      "mod": true
-    },
-    {
-      "group": "SUBATHON",
-      "name": "[SUBATHON] Pause Subathon",
-      "triggers": [
-        "!subathonPause",
-        "!pauseSubathon"
-      ],
-      "mod": true
-    },
-    {
-      "group": "SUBATHON",
-      "name": "[SUBATHON] Remove Event",
-      "triggers": [
-        "!subathonRemoveEvent",
-        "!subathonEventRemove"
-      ],
-      "mod": true
-    },
-    {
-      "group": "SUBATHON",
-      "name": "[SUBATHON] Remove Time",
-      "triggers": [
-        "!subathonRemoveTime",
-        "!subathonTimeRemove"
-      ],
-      "mod": true
-    },
-    {
-      "group": "SUBATHON",
-      "name": "[SUBATHON] Start Happy Hour",
-      "triggers": [
-        "!subathonStartHappyHour"
-      ],
-      "mod": true
-    },
-    {
-      "group": "SUBATHON",
-      "name": "[SUBATHON] Start Subathon",
-      "triggers": [
-        "!subathonStart",
-        "!startSubathon"
-      ],
-      "mod": true
-    },
-    {
-      "group": "SUBATHON",
-      "name": "[SUBATHON] Unpause Subathon",
-      "triggers": [
-        "!subathonUnpause",
-        "!subathonContinue",
-        "!unpauseSubathon",
-        "!continueSubathon"
-      ],
-      "mod": true
     },
     {
       "group": "WATCHTIME",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:06:37+01:00",
+  "updatedAt": "2026-12-28T23:16:56+01:00",
   "commands": [
     {
       "group": "",
@@ -52,6 +52,16 @@
     },
     {
       "group": "CASINO GAMES",
+      "name": "![CASINO GAMES] Higher Lower Bet",
+      "triggers": [
+        "!higherlower",
+        "!hilo",
+        "!hl"
+      ],
+      "mod": false
+    },
+    {
+      "group": "CASINO GAMES",
       "name": "![CASINO GAMES] Poker Bet",
       "triggers": [
         "!poker"
@@ -62,8 +72,8 @@
       "group": "CASINO GAMES",
       "name": "![CASINO GAMES] Roulette Bet",
       "triggers": [
-        "!bet",
         "!roulette",
+        "!bet",
         "!setzen"
       ],
       "mod": false
@@ -72,7 +82,8 @@
       "group": "CASINO GAMES",
       "name": "[CASINO GAMES] Blackjack Double Down",
       "triggers": [
-        "!double"
+        "!double",
+        "!doppeln"
       ],
       "mod": false
     },
@@ -80,7 +91,8 @@
       "group": "CASINO GAMES",
       "name": "[CASINO GAMES] Blackjack Hit",
       "triggers": [
-        "!hit"
+        "!hit",
+        "!karte"
       ],
       "mod": false
     },
@@ -88,7 +100,8 @@
       "group": "CASINO GAMES",
       "name": "[CASINO GAMES] Blackjack Split",
       "triggers": [
-        "!split"
+        "!split",
+        "!teilen"
       ],
       "mod": false
     },
@@ -96,7 +109,8 @@
       "group": "CASINO GAMES",
       "name": "[CASINO GAMES] Blackjack Stand",
       "triggers": [
-        "!stand"
+        "!stand",
+        "!stehen"
       ],
       "mod": false
     },
@@ -105,6 +119,32 @@
       "name": "[CASINO GAMES] Help",
       "triggers": [
         "!casino"
+      ],
+      "mod": false
+    },
+    {
+      "group": "CASINO GAMES",
+      "name": "[CASINO GAMES] Higher Lower Cashout",
+      "triggers": [
+        "!cashout"
+      ],
+      "mod": false
+    },
+    {
+      "group": "CASINO GAMES",
+      "name": "[CASINO GAMES] Higher Lower higher",
+      "triggers": [
+        "!higher",
+        "!höher"
+      ],
+      "mod": false
+    },
+    {
+      "group": "CASINO GAMES",
+      "name": "[CASINO GAMES] Higher Lower lower",
+      "triggers": [
+        "!lower",
+        "!weniger"
       ],
       "mod": false
     },
@@ -120,7 +160,8 @@
       "group": "CASINO GAMES",
       "name": "[CASINO GAMES] My Bets",
       "triggers": [
-        "!mybets"
+        "!mybets",
+        "!meinewetten"
       ],
       "mod": false
     },
@@ -340,46 +381,6 @@
     },
     {
       "group": "LOYALTY POINTS",
-      "name": "[High or Low] - Cashout",
-      "triggers": [
-        "!cashout"
-      ],
-      "mod": false
-    },
-    {
-      "group": "LOYALTY POINTS",
-      "name": "[High or Low] - higher",
-      "triggers": [
-        "!higher"
-      ],
-      "mod": false
-    },
-    {
-      "group": "LOYALTY POINTS",
-      "name": "[High or Low] - lower",
-      "triggers": [
-        "!lower"
-      ],
-      "mod": false
-    },
-    {
-      "group": "LOYALTY POINTS",
-      "name": "[High or Low] - Start Game",
-      "triggers": [
-        "!higherlower"
-      ],
-      "mod": false
-    },
-    {
-      "group": "LOYALTY POINTS",
-      "name": "[High or Low] - Stats",
-      "triggers": [
-        "!hlstats"
-      ],
-      "mod": false
-    },
-    {
-      "group": "LOYALTY POINTS",
       "name": "[LOYALTY POINTS] Accept Duel",
       "triggers": [
         "!accept"
@@ -446,7 +447,8 @@
       "group": "LOYALTY POINTS",
       "name": "[LOYALTY POINTS] Gamble",
       "triggers": [
-        "!gamble"
+        "!gamble",
+        "!roulette"
       ],
       "mod": false
     },

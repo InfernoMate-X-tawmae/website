@@ -100,11 +100,12 @@ const top = players.filter((p) => p.rank !== null).sort((a, b) => a.rank! - b.ra
       s.bought ? column('Scratchcards', s.bought, 'gekauft', [['Gewinne', fmt(s.wins)], ['Netto', net(s.pointsWon - s.pointsLost)], ['Höchster Gewinn', fmt(s.highestWin)]], 3, 4) : empty('Scratchcards', 3, 4),
     ].join('');
 
-    const ro = p.roulette, bj = p.blackjack, po = p.poker;
+    const ro = p.roulette, bj = p.blackjack, po = p.poker, hl = p.higherLower;
     const casino = [
-      ro ? column('Roulette', ro.rounds, 'Runden', [['Treffer', `${pctOf(ro.hits, ro.rounds)} %`], ['Netto', net(ro.paidOut - ro.wagered)], ['Bester Gewinn', ro.bestNumber >= 0 ? `${fmt(ro.best)} auf ${pocket(ro.bestNumber)}` : '–']], 0, 3) : empty('Roulette', 0, 3),
-      bj ? column('Blackjack', bj.hands, 'Hände', [['Gewonnen', `${pctOf(bj.wins, bj.hands)} %`], ['Blackjacks', fmt(bj.blackjacks)], ['Netto', net(bj.paidOut - bj.wagered)], ['Bester Gewinn', fmt(bj.best)]], 1, 3) : empty('Blackjack', 1, 3),
-      po ? column('Poker', po.hands, 'Hände', [['Gewonnen', `${pctOf(po.wins, po.hands)} %`], ['Bestes Blatt', po.bestHand ? esc(po.bestHand) : '–'], ['Netto', net(po.paidOut - po.wagered)], ['Bester Gewinn', fmt(po.best)]], 2, 3) : empty('Poker', 2, 3),
+      ro ? column('Roulette', ro.rounds, 'Runden', [['Treffer', `${pctOf(ro.hits, ro.rounds)} %`], ['Netto', net(ro.paidOut - ro.wagered)], ['Bester Gewinn', ro.bestNumber >= 0 ? `${fmt(ro.best)} auf ${pocket(ro.bestNumber)}` : '–']], 0, 4) : empty('Roulette', 0, 4),
+      bj ? column('Blackjack', bj.hands, 'Hände', [['Gewonnen', `${pctOf(bj.wins, bj.hands)} %`], ['Blackjacks', fmt(bj.blackjacks)], ['Netto', net(bj.paidOut - bj.wagered)], ['Bester Gewinn', fmt(bj.best)]], 1, 4) : empty('Blackjack', 1, 4),
+      po ? column('Poker', po.hands, 'Hände', [['Gewonnen', `${pctOf(po.wins, po.hands)} %`], ['Bestes Blatt', po.bestHand ? esc(po.bestHand) : '–'], ['Netto', net(po.paidOut - po.wagered)], ['Bester Gewinn', fmt(po.best)]], 2, 4) : empty('Poker', 2, 4),
+      hl ? column('Higher Lower', hl.rounds, 'Runden', [['Gewonnen', `${pctOf(hl.wins, hl.rounds)} %`], ['Längste Serie', fmt(hl.bestStreak)], ['Netto', net(hl.paidOut - hl.wagered)], ['Bester Gewinn', fmt(hl.best)]], 3, 4) : empty('Higher Lower', 3, 4),
     ].join('');
 
     const tw = p.twitch;
@@ -169,7 +170,7 @@ const top = players.filter((p) => p.rank !== null).sort((a, b) => a.rank! - b.ra
 
       <section class="reveal mt-12" style="--i:3" aria-labelledby="p-casino">
         <h3 id="p-casino" class="display text-5xl">Casino</h3>
-        <div class="mt-6 grid grid-cols-1 border-t border-white/15 lg:grid-cols-3">${casino}</div>
+        <div class="mt-6 grid grid-cols-1 border-t border-white/15 sm:grid-cols-2 lg:grid-cols-4">${casino}</div>
       </section>
       ${twitch ? `
       <section class="reveal mt-12" style="--i:4" aria-labelledby="p-twitch">

@@ -13,6 +13,7 @@ interface Props {
 
 const { casino, slots, pointsName } = Astro.props;
 const { roulette, blackjack, poker } = casino;
+const higherLower = casino.higherLower ?? { rounds: 0, won: 0, bestStreak: 0, wagered: 0, paidOut: 0, top: [] };
 
 const RED = new Set([1, 3, 5, 7, 9, 12, 14, 16, 18, 19, 21, 23, 25, 27, 30, 32, 34, 36]);
 const pocket = (n: number) => (n === 0 ? 'bg-roulette-green' : RED.has(n) ? 'bg-roulette-red' : 'bg-roulette-black ring-1 ring-inset ring-white/15');
@@ -26,7 +27,7 @@ const tables: {
   countLabel: string;
   rows: [string, string][];
   top: TopRow[];
-  artifact: 'roulette' | 'blackjack' | 'poker' | 'slots';
+  artifact: 'roulette' | 'blackjack' | 'poker' | 'higherlower' | 'slots';
 }[] = [
   {
     name: 'Roulette',
@@ -64,6 +65,19 @@ const tables: {
     ],
     top: poker.top,
     artifact: 'poker',
+  },
+  {
+    name: 'Higher Lower',
+    command: '!higherlower',
+    count: higherLower.rounds,
+    countLabel: 'Runden gespielt',
+    rows: [
+      ['Gewonnen', `${pct(higherLower.won, higherLower.rounds)} % der Runden`],
+      ['Eingesetzt', wagered(higherLower.wagered)],
+      ['Zurückgezahlt', payout(higherLower.paidOut, higherLower.wagered)],
+    ],
+    top: higherLower.top,
+    artifact: 'higherlower',
   },
   {
     name: 'Slot Machine',
@@ -119,6 +133,19 @@ const pokerWon = pct(poker.won, poker.hands);
                 <p class="flex items-baseline gap-2">
                   <span class="display num text-4xl">{fmt(blackjack.blackjacks)}×</span>
                   <span class="text-sm text-white/55">Blackjack</span>
+                </p>
+              </div>
+            )}
+            {t.artifact === 'higherlower' && (
+              <div class="flex items-center gap-4">
+                <div class="flex items-center gap-1.5" aria-hidden="true">
+                  <PlayingCard rank="7" suit="♥" />
+                  <svg viewBox="0 0 24 24" class="size-6 fill-none stroke-ember-light stroke-[3]" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4M5 11l7-7 7 7" /></svg>
+                  <PlayingCard rank="J" suit="♠" />
+                </div>
+                <p class="flex flex-wrap items-baseline gap-x-2">
+                  <span class="display num text-4xl">{fmt(higherLower.bestStreak)}×</span>
+                  <span class="text-sm text-white/55">längste Serie</span>
                 </p>
               </div>
             )}

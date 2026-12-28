@@ -28,6 +28,7 @@ export interface CasinoData {
   roulette: { rounds: number; wagered: number; paidOut: number; lastNumbers: number[]; top: TopRow[] };
   blackjack: { hands: number; won: number; blackjacks: number; wagered: number; paidOut: number; top: TopRow[] };
   poker: { hands: number; won: number; wagered: number; paidOut: number; top: TopRow[] };
+  higherLower?: { rounds: number; won: number; bestStreak: number; wagered: number; paidOut: number; top: TopRow[] };
 }
 
 export interface GamesData {
@@ -60,6 +61,7 @@ export interface PlayerStats extends PlayerIndexEntry {
   roulette: { rounds: number; hits: number; wagered: number; paidOut: number; best: number; bestNumber: number } | null;
   blackjack: { hands: number; wins: number; blackjacks: number; wagered: number; paidOut: number; best: number } | null;
   poker: { hands: number; wins: number; wagered: number; paidOut: number; best: number; bestHand: string } | null;
+  higherLower?: { rounds: number; wins: number; bestStreak: number; wagered: number; paidOut: number; best: number } | null;
   twitch: PlayerTwitch | null;
   youtube?: PlayerYouTube | null;
 }

@@ -5,18 +5,18 @@ import Footer from '../../components/Footer.astro';
 import { site } from '../../data/site';
 ---
 
-<Base title="Datenschutz InfernoMate Insights · InfernoMate" description="Datenschutzerklärung für das private Programm InfernoMate Insights.">
+<Base title="InfernoMate Insights: Datenschutz und Nutzung · InfernoMate" description="Datenschutzerklärung und Nutzungsbedingungen für das Programm InfernoMate Insights.">
   <Header />
   <main class="mx-auto max-w-[76rem] px-4 pb-24 pt-10 sm:px-6 sm:pt-16">
     <div class="border-b border-white/15 pb-10">
       <h1 class="display text-5xl [overflow-wrap:anywhere] sm:text-7xl">InfernoMate Insights</h1>
-      <p class="mt-3 text-white/60">Datenschutzerklärung für das Programm, Stand Dezember 2026</p>
+      <p class="mt-3 text-white/60">Datenschutzerklärung und Nutzungsbedingungen für das Programm, Stand Dezember 2026</p>
     </div>
 
     <div class="legal mt-10 max-w-[68ch]">
       <p>
-        „InfernoMate Insights“ ist ein privates Programm, mit dem ich die Zahlen meines eigenen YouTube-Kanals auswerte. Nur ich benutze
-        es. Mit dem Besuch von stats.infernomate.de hat es nichts zu tun, dafür gilt die <a href={site.privacy}>Datenschutzerklärung der Website</a>.
+        „InfernoMate Insights“ ist ein eigenes Programm, mit dem ich die Zahlen meiner eigenen Konten bei YouTube, TikTok, Instagram und
+        Twitch auswerte. Nur ich benutze es. Mit dem Besuch von stats.infernomate.de hat es nichts zu tun, dafür gilt die <a href={site.privacy}>Datenschutzerklärung der Website</a>.
       </p>
 
       <h2>Verantwortlich</h2>
@@ -28,21 +28,36 @@ import { site } from '../../data/site';
       </p>
       <p>Weitere Angaben stehen im <a href={site.imprint} target="_blank" rel="noopener">Impressum</a>.</p>
 
-      <h2>YouTube API Services</h2>
-      <p>
-        Das Programm verwendet die YouTube API Services von Google. Dafür gelten die{' '}
-        <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">Nutzungsbedingungen von YouTube</a> und die{' '}
-        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Datenschutzerklärung von Google</a>.
-      </p>
+      <h2>Welche Schnittstellen das Programm nutzt</h2>
+      <ul>
+        <li>
+          YouTube API Services von Google: Es gelten die{' '}
+          <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">Nutzungsbedingungen von YouTube</a> und die{' '}
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Datenschutzerklärung von Google</a>.
+        </li>
+        <li>
+          TikTok Login Kit und Display API: Es gilt die{' '}
+          <a href="https://www.tiktok.com/legal/page/eea/privacy-policy/de" target="_blank" rel="noopener">Datenschutzerklärung von TikTok</a>.
+        </li>
+        <li>
+          Instagram API von Meta: Es gilt die{' '}
+          <a href="https://privacycenter.instagram.com/policy" target="_blank" rel="noopener">Datenschutzrichtlinie von Meta</a>.
+        </li>
+        <li>
+          Twitch API: Es gilt die{' '}
+          <a href="https://www.twitch.tv/p/legal/privacy-notice/" target="_blank" rel="noopener">Datenschutzerklärung von Twitch</a>.
+        </li>
+      </ul>
 
       <h2>Welche Daten das Programm abruft</h2>
-      <p>Das Programm hat nur Leserechte und ruft nur Daten meines eigenen Kanals ab:</p>
+      <p>Das Programm liest nur. Es veröffentlicht und ändert nichts und ruft nur Daten meiner eigenen Konten ab:</p>
       <ul>
-        <li>Name des Kanals und Anzahl der Abonnenten</li>
-        <li>Titel, Datum und Link meiner Videos</li>
-        <li>Aufrufe, Likes, Anzahl der Kommentare und Wiedergabezeit je Video</li>
+        <li>Name des Kontos und Anzahl der Follower oder Abonnenten</li>
+        <li>Titel oder Beschreibung, Datum, Länge, Vorschaubild und Link meiner Beiträge, Clips und Videos</li>
+        <li>Zahlen je Beitrag, zum Beispiel Aufrufe, Reichweite, Likes, Anzahl der Kommentare, geteilte und gespeicherte Beiträge, Wiedergabezeit</li>
+        <li>bei Twitch-Clips den öffentlichen Namen der Person, die den Clip erstellt hat</li>
       </ul>
-      <p>Namen, Konten oder Kommentartexte von Zuschauern ruft es nicht ab.</p>
+      <p>Follower-Listen, Kommentartexte oder Nachrichten ruft es nicht ab.</p>
 
       <h2>Wofür und wo sie gespeichert werden</h2>
       <p>
@@ -53,13 +68,20 @@ import { site } from '../../data/site';
 
       <h2>Zugriff widerrufen</h2>
       <p>
-        Der Zugriff auf das YouTube-Konto lässt sich jederzeit in den{' '}
-        <a href="https://security.google.com/settings/security/permissions" target="_blank" rel="noopener">Sicherheitseinstellungen von Google</a>{' '}
-        widerrufen.
+        Der Zugriff lässt sich jederzeit in den Einstellungen des jeweiligen Kontos widerrufen, bei YouTube in den{' '}
+        <a href="https://security.google.com/settings/security/permissions" target="_blank" rel="noopener">Sicherheitseinstellungen von Google</a>, bei
+        TikTok, Instagram und Twitch bei den verbundenen Apps.
+      </p>
+
+      <h2 id="nutzung">Nutzungsbedingungen</h2>
+      <p>
+        InfernoMate Insights nutze nur ich, für meine eigenen Konten. Andere Personen können sich nicht anmelden, und es wird nicht zum
+        Download, zum Verkauf oder als Dienst angeboten. Das Programm hält sich an die Bedingungen der oben genannten Plattformen. Es
+        steht in keiner Verbindung zu YouTube, TikTok, Instagram oder Twitch und wird von ihnen nicht unterstützt.
       </p>
 
       <h2>Fragen</h2>
-      <p>Fragen und Beschwerden zum Datenschutz beantworte ich unter <a href="mailto:kontakt@infernomate.de">kontakt@infernomate.de</a>.</p>
+      <p>Fragen und Beschwerden zum Programm oder zum Datenschutz beantworte ich unter <a href="mailto:kontakt@infernomate.de">kontakt@infernomate.de</a>.</p>
     </div>
   </main>
   <Footer />
@@ -71,6 +93,7 @@ import { site } from '../../data/site';
     color: rgb(255 255 255 / 0.8);
   }
   .legal h2 {
+    scroll-margin-top: 6rem;
     margin-top: 2.75rem;
     font-size: 1.25rem;
     font-weight: 700;

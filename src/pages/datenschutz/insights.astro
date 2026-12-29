@@ -1,0 +1,96 @@
+---
+import Base from '../../layouts/Base.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import { site } from '../../data/site';
+---
+
+<Base title="Datenschutz InfernoMate Insights · InfernoMate" description="Datenschutzerklärung für das private Programm InfernoMate Insights.">
+  <Header />
+  <main class="mx-auto max-w-[76rem] px-4 pb-24 pt-10 sm:px-6 sm:pt-16">
+    <div class="border-b border-white/15 pb-10">
+      <h1 class="display text-5xl [overflow-wrap:anywhere] sm:text-7xl">InfernoMate Insights</h1>
+      <p class="mt-3 text-white/60">Datenschutzerklärung für das Programm, Stand Dezember 2026</p>
+    </div>
+
+    <div class="legal mt-10 max-w-[68ch]">
+      <p>
+        „InfernoMate Insights“ ist ein privates Programm, mit dem ich die Zahlen meines eigenen YouTube-Kanals auswerte. Nur ich benutze
+        es. Mit dem Besuch von stats.infernomate.de hat es nichts zu tun, dafür gilt die <a href={site.privacy}>Datenschutzerklärung der Website</a>.
+      </p>
+
+      <h2>Verantwortlich</h2>
+      <p>
+        InfernoMate Media, Inh. Dominik Moews<br />
+        c/o IP-Management #8682<br />
+        Ludwig-Erhard-Straße 18, 20459 Hamburg<br />
+        E-Mail: <a href="mailto:kontakt@infernomate.de">kontakt@infernomate.de</a>
+      </p>
+      <p>Weitere Angaben stehen im <a href={site.imprint} target="_blank" rel="noopener">Impressum</a>.</p>
+
+      <h2>YouTube API Services</h2>
+      <p>
+        Das Programm verwendet die YouTube API Services von Google. Dafür gelten die{' '}
+        <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">Nutzungsbedingungen von YouTube</a> und die{' '}
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Datenschutzerklärung von Google</a>.
+      </p>
+
+      <h2>Welche Daten das Programm abruft</h2>
+      <p>Das Programm hat nur Leserechte und ruft nur Daten meines eigenen Kanals ab:</p>
+      <ul>
+        <li>Name des Kanals und Anzahl der Abonnenten</li>
+        <li>Titel, Datum und Link meiner Videos</li>
+        <li>Aufrufe, Likes, Anzahl der Kommentare und Wiedergabezeit je Video</li>
+      </ul>
+      <p>Namen, Konten oder Kommentartexte von Zuschauern ruft es nicht ab.</p>
+
+      <h2>Wofür und wo sie gespeichert werden</h2>
+      <p>
+        Ich nutze die Daten, um meine Inhalte zu planen. Sie liegen auf meinem Computer, solange ich sie für die Auswertung brauche. Für die
+        Auswertung nutze ich auch den KI-Dienst Claude von Anthropic, der die Zahlen dabei verarbeitet. Sonst gebe ich sie nicht weiter, und
+        ich verkaufe sie nicht. Das Programm zeigt keine Werbung und setzt keine Cookies.
+      </p>
+
+      <h2>Zugriff widerrufen</h2>
+      <p>
+        Der Zugriff auf das YouTube-Konto lässt sich jederzeit in den{' '}
+        <a href="https://security.google.com/settings/security/permissions" target="_blank" rel="noopener">Sicherheitseinstellungen von Google</a>{' '}
+        widerrufen.
+      </p>
+
+      <h2>Fragen</h2>
+      <p>Fragen und Beschwerden zum Datenschutz beantworte ich unter <a href="mailto:kontakt@infernomate.de">kontakt@infernomate.de</a>.</p>
+    </div>
+  </main>
+  <Footer />
+</Base>
+
+<style>
+  .legal {
+    line-height: 1.7;
+    color: rgb(255 255 255 / 0.8);
+  }
+  .legal h2 {
+    margin-top: 2.75rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--color-paper);
+  }
+  .legal p,
+  .legal ul {
+    margin-top: 0.75rem;
+  }
+  .legal ul {
+    list-style: disc;
+    padding-left: 1.25rem;
+  }
+  .legal li {
+    margin-top: 0.35rem;
+  }
+  .legal a {
+    color: var(--color-ember-light);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    overflow-wrap: anywhere;
+  }
+</style>

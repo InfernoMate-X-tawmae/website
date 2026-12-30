@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T23:16:56+01:00",
+  "updatedAt": "2026-12-30T23:44:24+01:00",
   "subs": {
     "total": 14,
     "tier1": 14,
@@ -23,7 +23,7 @@
         "login": "vollkrasses",
         "name": "vollkrasses",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/97039414-c087-49c3-8a7a-1e9fed9aaf8d-profile_image-300x300.png",
-        "value": 25
+        "value": 26
       },
       {
         "login": "das_wildfraeulein",
@@ -201,8 +201,8 @@
     ]
   },
   "followers": {
-    "total": 407,
-    "lastWeek": 3,
+    "total": 409,
+    "lastWeek": 5,
     "top": [
       {
         "login": "vollkrasses",

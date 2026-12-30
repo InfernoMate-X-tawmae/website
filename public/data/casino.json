@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T23:16:56+01:00",
+  "updatedAt": "2026-12-30T23:44:24+01:00",
   "roulette": {
     "rounds": 22,
     "wagered": 509009,
@@ -129,17 +129,23 @@
     ]
   },
   "higherLower": {
-    "rounds": 1,
-    "won": 1,
+    "rounds": 14,
+    "won": 5,
     "bestStreak": 3,
-    "wagered": 100,
-    "paidOut": 115,
+    "wagered": 11300,
+    "paidOut": 22115,
     "top": [
       {
         "login": "vollkrasses",
         "name": "vollkrasses",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/97039414-c087-49c3-8a7a-1e9fed9aaf8d-profile_image-300x300.png",
-        "value": 15
+        "value": 8015
+      },
+      {
+        "login": "therealslimotter",
+        "name": "therealslimotter",
+        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/387be9cd-dde7-4c84-bd62-5e6a609a70e8-profile_image-300x300.png",
+        "value": 2800
       }
     ]
   }

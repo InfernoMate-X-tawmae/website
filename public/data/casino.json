@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:44:24+01:00",
+  "updatedAt": "2026-12-31T15:00:22+01:00",
   "roulette": {
     "rounds": 22,
     "wagered": 509009,
@@ -133,13 +133,13 @@
     "won": 5,
     "bestStreak": 3,
     "wagered": 11300,
-    "paidOut": 22115,
+    "paidOut": 22100,
     "top": [
       {
         "login": "vollkrasses",
         "name": "vollkrasses",
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/97039414-c087-49c3-8a7a-1e9fed9aaf8d-profile_image-300x300.png",
-        "value": 8015
+        "value": 8000
       },
       {
         "login": "therealslimotter",

@@ -1,0 +1,93 @@
+---
+import ArrowUpRight from '~icons/lucide/arrow-up-right';
+import SocialIcon from './SocialIcon.astro';
+import YouTubeStats from './YouTubeStats.astro';
+import { fmt, fmtDate } from '../lib/format';
+import { socials, type SocialId } from '../data/site';
+import type { SocialData, SocialStats, YouTubeData } from '../data/types';
+
+interface Props {
+  youtube: YouTubeData;
+  social: SocialData;
+}
+
+const { youtube, social } = Astro.props;
+const none: SocialStats = { followers: 0, views: 0, likes: 0, posts: 0, latest: null };
+const tiktok = social.tiktok ?? none;
+const instagram = social.instagram ?? none;
+const profile = (id: SocialId) => socials.find((s) => s.id === id)!;
+
+const cards = [
+  // Abonnenten, Aufrufe und Videos kommen frisch von YouTube, Likes und neuestes Video aus social.json
+  {
+    ...profile('youtube'),
+    color: 'text-youtube',
+    unit: 'Abonnenten',
+    posts: 'Videos',
+    newest: 'Neuestes Video',
+    stats: { ...(social.youtube ?? none), followers: youtube.channel.subscribers, views: youtube.channel.views, posts: youtube.channel.videos },
+  },
+  { ...profile('tiktok'), color: 'text-paper', unit: 'Follower', posts: 'Videos', newest: 'Neuestes Video', stats: tiktok },
+  { ...profile('instagram'), color: 'text-instagram', unit: 'Follower', posts: 'Beiträge', newest: 'Neuester Beitrag', stats: instagram },
+].filter((c) => c.stats.followers > 0);
+
+// Der neueste Beitrag erscheint nur, wenn er höchstens 60 Tage alt ist
+const recent = (stats: SocialStats) => (stats.latest && Date.now() - Date.parse(stats.latest.date) < 60 * 864e5 ? stats.latest : null);
+// Hashtags am Titel weglassen, außer er besteht nur daraus
+const clean = (title: string) => title.replace(/\s*#[\p{L}\p{N}_]+…?/gu, '').trim() || title;
+const intro = new Intl.ListFormat('de-DE').format(cards.map((c) => c.label));
+---
+
+{cards.length > 0 && (
+
+<section aria-labelledby="kanaele">
+  <div class="mx-auto max-w-[76rem] px-4 py-20 sm:px-6 sm:py-28">
+    <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-3">
+      <h2 id="kanaele" class="display text-6xl sm:text-7xl">Kanäle</h2>
+      <p class="text-white/60">{intro}</p>
+    </div>
+
+    <div class:list={['mt-10 grid grid-cols-1 border-t border-white/15', cards.length === 3 ? 'lg:grid-cols-3' : cards.length === 2 && 'lg:grid-cols-2']}>
+      {cards.map((c, i) => {
+        const latest = recent(c.stats);
+        return (
+          <article class:list={['flex min-w-0 flex-col border-white/10 py-9', i > 0 && 'border-t lg:border-l lg:border-t-0 lg:pl-10', i < cards.length - 1 && 'lg:pr-10']}>
+            <h3 class="display flex items-center gap-[0.25em] text-5xl">
+              <SocialIcon id={c.id} class={`size-[0.75em] shrink-0 ${c.color}`} />{c.label}
+            </h3>
+
+            <p class="mt-5 flex flex-wrap items-baseline gap-x-2.5">
+              <span class="display num text-7xl">{fmt(c.stats.followers)}</span>
+              <span class="text-white/55">{c.unit}</span>
+            </p>
+
+            <dl class="mt-5 text-sm">
+              {[['Aufrufe', c.stats.views] as const, ['Likes', c.stats.likes] as const, [c.posts, c.stats.posts] as const].map(([label, value]) => (
+                <div class="flex justify-between gap-4 border-t border-white/[0.08] py-2">
+                  <dt class="text-white/55">{label}</dt>
+                  <dd class="num text-right font-semibold">{fmt(value)}</dd>
+                </div>
+              ))}
+            </dl>
+
+            {latest && (
+              <a href={latest.url} target="_blank" rel="noopener" class="group mt-4 block min-w-0">
+                <span class="text-xs font-semibold text-white/55">{c.newest}, {fmtDate(latest.date)}</span>
+                <span class="mt-1 line-clamp-2 font-semibold transition-colors [overflow-wrap:anywhere] group-hover:text-ember-light">{clean(latest.title) || 'Ansehen'}</span>
+              </a>
+            )}
+
+            <p class="mt-auto pt-6">
+              <a href={c.href} target="_blank" rel="noopener" aria-label={`${c.label}: zum Profil`} class="inline-flex items-center gap-1 py-1 text-sm font-semibold text-white/60 transition-colors hover:text-paper">
+                Zum Profil <ArrowUpRight class="size-4" aria-hidden="true" />
+              </a>
+            </p>
+          </article>
+        );
+      })}
+    </div>
+
+    <YouTubeStats youtube={youtube} />
+  </div>
+</section>
+)}

@@ -2,13 +2,14 @@
 import type { ComponentProps } from 'astro/types';
 import MiniBoard from './MiniBoard.astro';
 import { fmt, fmtTime, pct } from '../lib/format';
-import type { CommunityData } from '../data/types';
+import type { ClipsData, CommunityData } from '../data/types';
 
 interface Props {
   community: CommunityData;
+  clips: ClipsData;
 }
 
-const { community } = Astro.props;
+const { community, clips } = Astro.props;
 const { watchtime, lurks, songs } = community;
 const checkins = community.checkins ?? { count: 0, people: 0, top: [] };
 const per = (a: number, b: number) => (b > 0 ? Math.round(a / b) : 0);
@@ -88,6 +89,19 @@ const panels: {
     top: lurks.top,
     topValue: fmtTime,
   },
+  {
+    key: 'clips',
+    name: 'Clips',
+    count: fmt(clips.count),
+    countLabel: 'Clips aus der Community',
+    rows: [
+      ['Leute, die geclippt haben', fmt(clips.people)],
+      ['Im Schnitt pro Person', fmt(per(clips.count, clips.people))],
+    ],
+    topLabel: 'Meistgesehene Clips',
+    top: clips.top.map((c) => ({ login: null, name: c.title, note: `von ${c.creator}`, avatar: null, value: c.value, href: c.url })),
+    topValue: (v) => `${fmt(v)} ${v === 1 ? 'Aufruf' : 'Aufrufe'}`,
+  },
 ];
 const shown = panels.filter((g) => g.top.length > 0);
 ---
@@ -98,7 +112,7 @@ const shown = panels.filter((g) => g.top.length > 0);
   <div class="mx-auto max-w-[76rem] px-4 py-16 sm:px-6 sm:py-20">
   <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-3">
     <h2 id="community" class="display text-6xl sm:text-7xl">Community</h2>
-    <p class="text-white/60">Watchtime, Check-ins, Song Requests und Lurks</p>
+    <p class="text-white/60">Watchtime, Check-ins, Song Requests{clips.count > 0 ? ', Lurks und Clips' : ' und Lurks'}</p>
   </div>
 
   <div class="mt-10 grid grid-cols-1 border-t border-white/15 lg:grid-cols-2">

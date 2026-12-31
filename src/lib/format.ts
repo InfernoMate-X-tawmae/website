@@ -5,10 +5,12 @@ const stamp = new Intl.DateTimeFormat('de-DE', {
   timeStyle: 'short',
   timeZone: 'Europe/Berlin',
 });
+const day = new Intl.DateTimeFormat('de-DE', { day: 'numeric', month: 'long', timeZone: 'Europe/Berlin' });
 
 export const fmt = (n: number) => whole.format(n);
 export const fmtCompact = (n: number) => compact.format(n);
 export const fmtStamp = (iso: string) => (iso ? `${stamp.format(new Date(iso))} Uhr` : '–');
+export const fmtDate = (iso: string) => day.format(new Date(iso));
 export const fmtNet = (n: number) => (n > 0 ? `+${whole.format(n)}` : n < 0 ? `−${whole.format(-n)}` : '0');
 export const pct = (part: number, total: number) => (total > 0 ? Math.round((part / total) * 100) : 0);
 

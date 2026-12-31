@@ -97,6 +97,29 @@ export interface YouTubeData {
   superChats: { total: number; people: number; top: TopRow[] };
 }
 
+// Zahlen von TikTok, Instagram und YouTube aus InfernoMate Insights
+export interface SocialStats {
+  followers: number;
+  views: number;
+  likes: number;
+  posts: number;
+  latest: { url: string; title: string; date: string } | null;
+}
+
+export interface SocialData {
+  updatedAt: string;
+  youtube?: SocialStats | null;
+  tiktok?: SocialStats | null;
+  instagram?: SocialStats | null;
+}
+
+// Nur Clips von Zuschauern, ohne die des Streamers
+export interface ClipsData {
+  updatedAt: string;
+  count: number;
+  people: number;
+  top: { url: string; title: string; creator: string; date: string; value: number }[];
+}
 
 export interface CommandEntry {
   group: string;

@@ -18,8 +18,7 @@ const week = loyalty.leaderboards.week[0];
 const leader = week ?? loyalty.leaderboards.current[0];
 const leaderLabel = week ? 'Bester Earner diese Woche' : 'Gerade auf Platz 1';
 const leaderUnit = week ? `${loyalty.pointsName} verdient` : loyalty.pointsName;
-const channels = socials.filter((s) => s.id === 'youtube' || s.id === 'tiktok' || s.id === 'instagram');
-const listed = socials.filter((s) => s.id === 'x' || s.id === 'kofi');
+const listed = socials.filter((s) => s.id !== 'twitch' && s.id !== 'discord');
 ---
 
 <section class="mx-auto max-w-[76rem] px-4 pt-10 sm:px-6 sm:pt-14">
@@ -35,13 +34,8 @@ const listed = socials.filter((s) => s.id === 'x' || s.id === 'kofi');
       </p>
       <div class="mt-6 flex flex-wrap gap-3">
         <a href={site.twitch} target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-md bg-ember px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-ember-light">
-          <Twitch class="size-4" aria-hidden="true" /> Twitch
+          <Twitch class="size-4" aria-hidden="true" /> Zum Stream
         </a>
-        {channels.map((c) => (
-          <a href={c.href} target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-md border border-white/20 px-5 py-3 text-sm font-bold transition-colors hover:border-white/50">
-            <SocialIcon id={c.id} class="size-4" /> {c.label}
-          </a>
-        ))}
         <a href={site.discord} target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-md border border-white/20 px-5 py-3 text-sm font-bold transition-colors hover:border-white/50">
           <Discord class="size-4" aria-hidden="true" /> Discord
         </a>

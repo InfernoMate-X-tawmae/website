@@ -3,35 +3,27 @@ import flame from '../assets/brand/flame.webp';
 import ArrowUpRight from '~icons/lucide/arrow-up-right';
 import Menu from '~icons/lucide/menu';
 import X from '~icons/lucide/x';
-import Twitch from '~icons/simple-icons/twitch';
-import SocialIcon from './SocialIcon.astro';
-import { site, socials } from '../data/site';
+import { site } from '../data/site';
 import { loadData } from '../lib/data';
 import { url } from '../lib/format';
 import type { SocialData, YouTubeData } from '../data/types';
 
-// Jeder Button erscheint erst mit Daten seiner Plattform, der Menüpunkt mit Daten von einem der drei Kanäle
+// Der Menüpunkt „Kanäle“ erscheint erst mit Daten von einem der drei Kanäle
 const yt = await loadData<YouTubeData>('youtube.json');
-const hasYouTube = yt.channel.subscribers + yt.viewers.total + yt.members.total + yt.gifts.total + yt.superChats.total > 0;
 const social = await loadData<SocialData>('social.json');
 const hasChannels = yt.channel.subscribers + (social.tiktok?.followers ?? 0) + (social.instagram?.followers ?? 0) > 0;
-const channels = socials.filter(
-  (s) =>
-    (s.id === 'youtube' && hasYouTube) ||
-    (s.id === 'tiktok' && (social.tiktok?.followers ?? 0) > 0) ||
-    (s.id === 'instagram' && (social.instagram?.followers ?? 0) > 0),
-);
 
+// menuOnly: steht nur im ausklappbaren Menü, damit die Leiste am Desktop übersichtlich bleibt
 const nav = [
   { label: 'Rangliste', href: url('#rangliste') },
-  { label: 'Spieler', href: url('spieler/') },
-  { label: 'Commands', href: url('commands/') },
   { label: 'Casino', href: url('#casino') },
-  { label: 'Chat-Spiele', href: url('#chat-spiele') },
-  { label: 'Twitch', href: url('#twitch') },
+  { label: 'Chat-Spiele', href: url('#chat-spiele'), menuOnly: true },
+  { label: 'Twitch', href: url('#twitch'), menuOnly: true },
   ...(hasChannels ? [{ label: 'Kanäle', href: url('#kanaele') }] : []),
   { label: 'Community', href: url('#community') },
-  { label: 'Mehr', href: url('#mehr') },
+  { label: 'Spieler', href: url('spieler/') },
+  { label: 'Commands', href: url('commands/') },
+  { label: 'Mehr', href: url('#mehr'), menuOnly: true },
 ];
 ---
 
@@ -40,24 +32,15 @@ const nav = [
     <a href={url()} class="shrink-0" aria-label="InfernoMate, Startseite">
       <img src={flame.src} alt="" width="28" height="28" class="size-7" />
     </a>
-    <nav class="hidden min-w-0 gap-3 text-sm font-semibold text-white/60 lg:flex xl:gap-7" aria-label="Hauptmenü">
-      {nav.map((item) => <a href={item.href} class="shrink-0 py-1 transition-colors hover:text-paper">{item.label}</a>)}
+    <nav class="hidden min-w-0 gap-6 text-sm font-semibold text-white/60 lg:flex xl:gap-7" aria-label="Hauptmenü">
+      {nav.filter((item) => !item.menuOnly).map((item) => <a href={item.href} class="shrink-0 py-1 transition-colors hover:text-paper">{item.label}</a>)}
       <a href={site.shop} target="_blank" rel="noopener" class="inline-flex shrink-0 items-center gap-0.5 py-1 transition-colors hover:text-paper">
         Shop <ArrowUpRight class="size-3.5" aria-hidden="true" />
       </a>
     </nav>
-    <div class="ml-auto flex shrink-0 items-center gap-1.5">
-      {channels.map((c) => (
-        <a href={c.href} target="_blank" rel="noopener" title={c.label} class:list={['size-9 items-center justify-center rounded-md border border-white/20 transition-colors hover:border-white/50', c.id === 'youtube' ? 'inline-flex' : 'hidden min-[360px]:inline-flex']}>
-          <SocialIcon id={c.id} class="size-4" />
-          <span class="sr-only">{c.label}</span>
-        </a>
-      ))}
-      <a href={site.twitch} target="_blank" rel="noopener" class="inline-flex h-9 items-center rounded-md bg-ember px-3.5 text-sm font-bold text-white transition-colors hover:bg-ember-light lg:w-9 lg:justify-center lg:px-0 xl:w-auto xl:px-3.5">
-        <Twitch class="hidden size-4 lg:block xl:hidden" aria-hidden="true" />
-        <span class="lg:sr-only xl:not-sr-only">Twitch</span>
-      </a>
-    </div>
+    <a href={site.twitch} target="_blank" rel="noopener" class="ml-auto inline-flex h-9 shrink-0 items-center rounded-md bg-ember px-3.5 text-sm font-bold text-white transition-colors hover:bg-ember-light">
+      Twitch
+    </a>
     <button id="menu-button" type="button" aria-expanded="false" aria-controls="menu" class="group -mr-2 flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-md transition-colors hover:bg-white/5 lg:hidden">
       <span class="sr-only">Menü</span>
       <Menu class="size-6 group-aria-expanded:hidden" aria-hidden="true" />
